@@ -1,5 +1,6 @@
 <?php
 
 return [
-    App\Providers\AppServiceProvider::class,
+    Core\App\Providers\AppServiceProvider::class,
+    Modules\User\App\Providers\UserModuleProvider::class,
 ];
